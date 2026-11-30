@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-11-29T16:24:49+00:00",
+  "fetched_at": "2026-11-30T20:20:43+00:00",
   "source": "Denton County, TX \u2014 Clerk + DCAD",
   "date_range": {
-    "start": "2026-11-22",
-    "end": "2026-11-29"
+    "start": "2026-11-23",
+    "end": "2026-11-30"
   },
-  "total": 4,
+  "total": 6,
   "with_address": 0,
   "records": [
     {
@@ -96,6 +96,58 @@
       "grantee": "GIBSON TRACEY WAYNE",
       "amount": 0.0,
       "legal": "Subdivision-  Name: HOLIDAY PARK ADDN Lot: 4 Block: D, Reference - 2 / 81",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "TX",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "clerk_url": "",
+      "flags": [
+        "Lis pendens",
+        "New this week",
+        "LLC / corp owner"
+      ],
+      "score": 45
+    },
+    {
+      "doc_num": "2026-134644",
+      "doc_type": "RELEASE OF LIS PENDENS",
+      "cat": "LP",
+      "cat_label": "Lis Pendens",
+      "filed": "2026-11-25",
+      "owner": "ENDERBY GAS INC",
+      "grantee": "TEXAS GREEN STAR LLC",
+      "amount": 0.0,
+      "legal": "Survey-  Name: BURLESON SUR Survey: 93 Acres: 81.584",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "TX",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "clerk_url": "",
+      "flags": [
+        "Lis pendens",
+        "New this week",
+        "LLC / corp owner"
+      ],
+      "score": 45
+    },
+    {
+      "doc_num": "2026-135168",
+      "doc_type": "LIS PENDENS (NOTICE OF)",
+      "cat": "LP",
+      "cat_label": "Lis Pendens",
+      "filed": "2026-11-30",
+      "owner": "STATE OF TEXAS",
+      "grantee": "",
+      "amount": 0.0,
+      "legal": "N/A",
       "prop_address": "",
       "prop_city": "",
       "prop_state": "TX",
